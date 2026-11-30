@@ -1,8 +1,9 @@
-import 'package:lab5/main.dart';
-
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:lab5/cubits/calculator_cubit.dart';
+import 'package:lab5/cubits/history_cubit.dart';
+import 'package:lab5/data/calculation_store.dart';
 
 void main() {
   test('Проценты, дробный срок, согласие и неверные числа', () async {
